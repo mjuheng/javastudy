@@ -9,11 +9,18 @@ spring:
         server-addr: 127.0.0.1:8848
         username: nacos
         password: nacos
+        enabled: ${NACOS_DISCOVERY_ENABLED:false}
     gateway:
       routes:
-        - id: cloud-base
-          uri: lb://cloud-base
+        - id: java-toolbox
+          uri: ${JAVA_TOOLBOX_URI:http://localhost:8080}
           predicates:
-            - Path=/cloud-base/**
+            - Path=/java-toolbox/**
+          filters:
+            - StripPrefix=1
+        - id: spring-lab
+          uri: ${SPRING_LAB_URI:http://localhost:8081}
+          predicates:
+            - Path=/spring-lab/**
           filters:
             - StripPrefix=1

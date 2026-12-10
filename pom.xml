@@ -5,11 +5,12 @@
     <artifactId>javastudy</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>pom</packaging>
+    <name>javastudy</name>
+    <description>Java 工具、Spring 工具与中间件学习实验。</description>
     <modules>
-        <module>cloud</module>
-        <module>cloud-base</module>
+        <module>java-toolbox</module>
+        <module>spring-lab</module>
         <module>cloud-gateway</module>
-        <module>base</module>
         <module>zyaud</module>
     </modules>
 

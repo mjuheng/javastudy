@@ -11,6 +11,8 @@
 
     <groupId>org.example</groupId>
     <artifactId>cloud-gateway</artifactId>
+    <name>cloud-gateway - 微服务网关实验</name>
+    <description>Spring Cloud Gateway 路由与过滤器实验。</description>
 
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
